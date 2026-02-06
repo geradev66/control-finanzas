@@ -1,0 +1,12 @@
+METHOD ROUTE                                                 HANDLER
+GET    /                                                     closure
+POST   /incomes                                              #controllers/incomes_controller.store
+PUT    /incomes/:id                                          #controllers/incomes_controller.update
+DELETE /incomes/:id                                          #controllers/incomes_controller.destroy
+POST   /expenses                                             #controllers/expenses_controller.store
+PUT    /expenses/:id                                         #controllers/expenses_controller.update
+DELETE /expenses/:id                                         #controllers/expenses_controller.destroy
+GET    /financials/summary                                   #controllers/financials_controller.summary
+GET    /financials/history                                   #controllers/financials_controller.history
+GET    /swagger                                              closure
+GET    /docs                                                 closure
