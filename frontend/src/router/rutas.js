@@ -1,4 +1,4 @@
-import { createMemoryHistory,createRouter } from "vue-router";
+import { createWebHistory, createRouter } from "vue-router";
 import Transacciones from "../pages/Transacciones.vue";
 import General from "../pages/General.vue";
 
@@ -15,7 +15,7 @@ const routes = [
 ]
 
 const router = createRouter({
-    history: createMemoryHistory(),
+    history: createWebHistory(),
     routes
 })
 
